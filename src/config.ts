@@ -75,7 +75,7 @@ export const config = {
   //
   // Every completed chatbot quote then lands in your inbox with the
   // customer's name, contact, postcode, bill, roof type and full estimate.
-  web3formsKey: "",
+  web3formsKey: "efcf684a-441a-4001-99d1-e132d252b81b",
 
   // ── TESTIMONIALS ──────────────────────────────────────────
   // ⚠️ LEGAL: Publishing invented testimonials breaches s18 of the Australian
